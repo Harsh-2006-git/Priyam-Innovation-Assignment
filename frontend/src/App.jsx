@@ -105,6 +105,9 @@ function App() {
         <Typography variant="body2" sx={{ color: 'rgba(255,255,255,0.5)' }}>
           &copy; {new Date().getFullYear()} Priyam Innovation. All rights reserved.
         </Typography>
+        <Typography variant="caption" sx={{ color: 'rgba(255,255,255,0.3)', display: 'block', mt: 1, letterSpacing: 1 }}>
+          API Endpoint: {import.meta.env.VITE_BACKEND_URL || 'http://localhost:5000'}
+        </Typography>
       </Box>
     </ThemeProvider>
   );
